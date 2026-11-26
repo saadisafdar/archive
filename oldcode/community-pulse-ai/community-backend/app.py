@@ -2,6 +2,8 @@ from flask import Flask, request, jsonify
 from flask_cors import CORS
 import google.generativeai as genai
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 CORS(app) # Allows your frontend to talk to this backend
 
