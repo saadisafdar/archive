@@ -3,3 +3,35 @@ temp_auto_push.bat
 temp_interactive_push.bat
 config.bat
 node_modules
+
+**/__init__.py
+**/admin.py
+**/models.py
+**/tests.py
+**/migrations/__init__.py
+**/asgi.py
+**/wsgi.py
+
+# Virtual environment
+myworld/
+.venv/
+venv/
+env/
+
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Django local database & logs
+*.sqlite3
+*.sqlite3-journal
+*.log
+
+# Environment variables & secrets
+
+# IDE / OS junk
+.idea/
+.DS_Store
+Thumbs.db
