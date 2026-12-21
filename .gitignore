@@ -30,11 +30,16 @@ __pycache__/
 *.log
 
 # Environment variables & secrets
+<<<<<<< HEAD
 .env
 .env.*
 
 # IDE / OS junk
 .vscode/
+=======
+
+# IDE / OS junk
+>>>>>>> 5d6e6e87ee062601a57a21ce54f86730c47d991a
 .idea/
 .DS_Store
 Thumbs.db
