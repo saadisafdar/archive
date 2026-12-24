@@ -1,45 +1,67 @@
+# Local-only files
 branch_structure.json
 temp_auto_push.bat
 temp_interactive_push.bat
 config.bat
-node_modules
 
-**/__init__.py
-**/admin.py
-**/models.py
-**/tests.py
-**/migrations/__init__.py
-**/asgi.py
-**/wsgi.py
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
 
-# Virtual environment
-myworld/
-.venv/
-venv/
-env/
-
-# Byte-compiled / cache files
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
 
-# Django local database & logs
+# Django local data and logs
 *.sqlite3
 *.sqlite3-journal
 *.log
 
-# Environment variables & secrets
-<<<<<<< HEAD
-.env
-.env.*
+# Node.js and frontend build output
+node_modules/
+coverage/
+dist/
+.next/
+.nuxt/
+.vite/
+.turbo/
+*.tsbuildinfo
 
-# IDE / OS junk
+# C/C++ and Java build output
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.class
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Editors and operating systems
 .vscode/
-=======
-
-# IDE / OS junk
->>>>>>> 5d6e6e87ee062601a57a21ce54f86730c47d991a
 .idea/
 .DS_Store
 Thumbs.db
+Desktop.ini
+*.swp
+*.swo
