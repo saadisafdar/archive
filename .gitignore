@@ -31,6 +31,15 @@ ENV/
 *.sqlite3-journal
 *.log
 
+# Ignore selected Django source filenames throughout the repository
+**/__init__.py
+**/admin.py
+**/models.py
+**/tests.py
+**/asgi.py
+**/wsgi.py
+**/migrations/__init__.py
+
 # Node.js and frontend build output
 node_modules/
 coverage/
