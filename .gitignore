@@ -5,8 +5,6 @@ temp_interactive_push.bat
 config.bat
 
 # Environment variables and secrets
-.env
-.env.*
 !.env.example
 !.env.*.example
 
@@ -30,6 +28,15 @@ ENV/
 *.sqlite3
 *.sqlite3-journal
 *.log
+
+# Ignore selected Django source filenames throughout the repository
+**/__init__.py
+**/admin.py
+**/models.py
+**/tests.py
+**/asgi.py
+**/wsgi.py
+**/migrations/__init__.py
 
 # Node.js and frontend build output
 node_modules/
@@ -58,7 +65,6 @@ CMakeCache.txt
 .ipynb_checkpoints/
 
 # Editors and operating systems
-.vscode/
 .idea/
 .DS_Store
 Thumbs.db
